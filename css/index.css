@@ -1,0 +1,93 @@
+header{
+    text-align: left;
+    font-size: 32px;
+    font-weight: 900;
+    padding: 5px 10px;
+    border-bottom: 1px solid #a9a9a9;
+    text-shadow: 10px 15px 10px #c5c5c5
+}
+
+.meme{
+    color: tomato
+}
+
+.js {
+    color: #87ceeb
+}
+
+.viewer {
+    display: inline-block;
+    height: 100%;
+    width: 65vw;
+    margin-left: 15px;
+    text-align: center
+}
+
+.viewer>svg {
+    height: 100%;
+    max-width: 100%;
+    vertical-align: middle
+}
+body{
+    display: flex;
+    flex-direction: column;
+    height: calc(100vh - 30px);
+}
+article>*:first-child{
+    flex-grow: 1;
+}
+article{
+    flex-grow: 1;
+    display: flex;
+}
+form{
+    overflow-y: scroll;
+    height: calc(100vh - 110px);
+    text-align: center;
+}
+.memeForm {
+    display: inline-block;
+    height: 100%;
+    width: 32vw;
+    margin-left: 10px;
+    overflow-y: auto
+}
+
+.smallNumber {
+    width: 50px
+}
+
+.Button {
+    margin: 5px 10px;
+    padding: 5px 20px;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    border-radius: 7px;
+    box-shadow: 10px 10px 25px grey;
+    width: -webkit-fit-content;
+    width: -moz-fit-content;
+    width: fit-content;
+    vertical-align: middle
+}
+
+.Button:hover {
+    background-color: #002400;
+    box-shadow: 10px 10px 15px grey
+}
+
+ 
+ 
+footer {
+    text-align: center;
+    font-style: italic;
+    height: 15px;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    position: absolute;
+    bottom: 8px;
+    right: 0;
+    left: 0;
+    vertical-align: middle
+}
