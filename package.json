@@ -1,0 +1,25 @@
+{
+  "name": "2026-12-08-jlh",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "lite-server"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jlhusson78/2026-12-08-jlh.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jlhusson78/2026-12-08-jlh/issues"
+  },
+  "homepage": "https://github.com/jlhusson78/2026-12-08-jlh#readme",
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  }
+}
+
