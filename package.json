@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "lite-server"
+    "start": "lite-server",
+    "api":"json-server -p 5635 db.json"
   },
   "repository": {
     "type": "git",
